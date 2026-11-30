@@ -1,24 +1,4 @@
-/* ==========================================================
-   Idaho Sports - College Sports page styles (styles1.css)
-   Palette (from site plan, primary matched to the logo):
-     Primary   #002562  (navy, from logo)
-     Secondary #3F88C5  (sky blue)
-     Accent 1  #0A0908  (near black)
-     Accent 2  #FFE066  (yellow)
-   Fonts: Integral CF (headings), Work Sans (paragraphs)
-   ========================================================== */
 
-/* Work Sans is loaded from the HTML <head> (not here) so it loads faster.
-   Put these lines in <head> BEFORE the stylesheet link:
-
-   <link rel="preconnect" href="https://fonts.googleapis.com">
-   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-   <link href="https://fonts.googleapis.com/css2?family=Work+Sans:wght@400;600&display=swap" rel="stylesheet">
-   <link rel="stylesheet" href="styles1.css">
-*/
-
-/* Integral CF is not a Google font. Put the font files in a /fonts folder
-   (or change the paths) and this will load them. */
 @font-face {
     font-family: "Integral CF";
     src: url("fonts/IntegralCF-Regular.woff2") format("woff2"),
